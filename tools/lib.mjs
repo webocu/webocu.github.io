@@ -14,9 +14,13 @@ export const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex'
 
 export const siteOf = (cfg) => cfg.site.replace(/\/+$/, '');
 
-// Convention shared with the app repositories: tag v<version>, asset <id>_<version>_all.ipk.
+// Convention shared with the app repositories: tag v<version>, asset <id>_<version>_<arch>.ipk, where
+// a native app is built for ARM (arm) and a web app or a service for any (all).
 export const tagOf = (app) => app.tag ?? `v${app.version}`;
-export const assetOf = (app) => app.asset ?? `${app.id}_${app.version}_all.ipk`;
+export const archOf = (app) => (app.type === 'native' ? 'arm' : 'all');
+export const assetOf = (app) => app.asset ?? `${app.id}_${app.version}_${archOf(app)}.ipk`;
+// Where the app repository keeps its icon: pkg/ for a native app, source/icons/ for a web app.
+export const iconPathOf = (app) => (app.type === 'native' ? 'pkg/icon.png' : 'source/icons/icon.png');
 export const ipkUrlOf = (app) =>
   `https://github.com/${app.github}/releases/download/${tagOf(app)}/${assetOf(app)}`;
 export const iconUrlOf = (cfg, app) => `${siteOf(cfg)}/apps/${app.id}/icon.png`;

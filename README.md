@@ -47,14 +47,15 @@ each app with `ares-install` instead.
 Needs Node 20 or newer, nothing else.
 
 1. In the app repository: build, then publish a GitHub release `v<version>` with the file
-   `<id>_<version>_all.ipk` attached. Never replace an asset after it is published; release a new version.
+   `<id>_<version>_<arch>.ipk` attached (`arm` for a native app, `all` for a web app; `asset` in
+   `apps.json` overrides the name). Never replace an asset after it is published; release a new version.
 2. Here: `make sync APP=<id> VERSION=<version>`. It downloads the asset and writes its `sha256` and size
    into `apps.json`. Add `ICON=1` to refresh the icon from the tag.
 3. `make build`, then `make check` and `make verify`.
 4. Commit and push. GitHub Pages publishes `main`; `make verify LIVE=1` checks the published site.
 
 Before the release exists (the first time), hash the local file instead:
-`make sync APP=<id> FILE=path/to/<id>_<version>_all.ipk`, and upload exactly that file.
+`make sync APP=<id> FILE=path/to/<id>_<version>_<arch>.ipk`, and upload exactly that file.
 
 To add an app: add an entry to `apps.json`, then `apps/<id>/icon.png` and `apps/<id>/description.html` (and,
 if you want a picture in it, `apps/<id>/preview.gif`, linked from the description with its full address).

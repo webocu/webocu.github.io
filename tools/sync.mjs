@@ -6,10 +6,10 @@
 //   --version   bump the app to this version first
 //   --file      hash a local IPK instead of downloading the release asset
 //               (before the release exists; upload exactly this file afterwards)
-//   --icon      also fetch source/icons/icon.png of the release tag
+//   --icon      also fetch the app's icon of the release tag (pkg/icon.png, source/icons/icon.png for a web app)
 import { readFileSync, writeFileSync } from 'node:fs';
 import { basename, join } from 'node:path';
-import { APPS_JSON, ROOT, assetOf, download, ipkUrlOf, readConfig, sha256, tagOf } from './lib.mjs';
+import { APPS_JSON, ROOT, assetOf, download, iconPathOf, ipkUrlOf, readConfig, sha256, tagOf } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const flag = (name) => {
@@ -51,7 +51,7 @@ writeFileSync(APPS_JSON, `${JSON.stringify(cfg, null, 2)}\n`);
 console.log(`${app.id} ${app.version}: sha256 ${app.ipkHash.sha256}, ${app.ipkSize} bytes`);
 
 if (args.includes('--icon')) {
-  const url = `https://raw.githubusercontent.com/${app.github}/${tagOf(app)}/source/icons/icon.png`;
+  const url = `https://raw.githubusercontent.com/${app.github}/${tagOf(app)}/${iconPathOf(app)}`;
   writeFileSync(join(ROOT, 'apps', app.id, 'icon.png'), await download(url));
   console.log(`icon updated from ${url}`);
 }
