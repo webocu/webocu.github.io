@@ -28,6 +28,20 @@
         "sha256": "2826a3edc136d7e64b8eee1fcffa2a48be942539370e38aea7762d8f718e35ce"
       },
       "ipkSize": 2575412
+    },
+    {
+      "id": "com.sostk.vplayer",
+      "title": "Pylon (mod)",
+      "shortDescription": "VLC's playback engine as a native webOS app (mod)",
+      "appDescription": "VLC's playback engine as a native webOS app",
+      "github": "etix-git/vplayer-mod",
+      "version": "0.1.1",
+      "type": "native",
+      "rootRequired": "optional",
+      "ipkHash": {
+        "sha256": "62e087c3419c66ab333c9e9d19ffb1daa6504d4fce7e6b4d11161e5856fe3a37"
+      },
+      "ipkSize": 40893242
     }
   ]
 }

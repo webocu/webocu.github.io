@@ -1,12 +1,13 @@
 # webocu.github.io
 
 An app catalog for the [webOS Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel)
-with the WebOCU apps for webOS TV:
+with the WebOCU apps for webOS TV, and a modified version of the Pylon player:
 
 | App | Id | Source |
 | --- | --- | --- |
 | WebOCU Dock: an overlay app launcher | `webocu.dock` | [webocu/webocu-dock](https://github.com/webocu/webocu-dock) |
 | WebOCU Settings: an overlay settings panel | `webocu.settings` | [webocu/webocu-settings](https://github.com/webocu/webocu-settings) |
+| Pylon (mod): VLC's playback engine, a modified version of [Pylon](https://github.com/Native-Webos/vplayer) with the same id | `com.sostk.vplayer` | [etix-git/vplayer-mod](https://github.com/etix-git/vplayer-mod) |
 
 ## Add it to the Homebrew Channel
 
@@ -14,7 +15,7 @@ The Homebrew Channel needs a TV rooted with [webosbrew](https://www.webosbrew.or
 
 1. Open the Homebrew Channel, then **Settings → Add repository**.
 2. Enter `https://webocu.github.io/`
-3. Both apps appear in the list; open one and press **Install**.
+3. The apps appear in the list; open one and press **Install**.
 
 The address answers with the catalog itself (JSON), so the short form above works. The same
 document is also served as `https://webocu.github.io/repo.json`.
