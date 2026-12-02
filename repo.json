@@ -56,18 +56,18 @@
       "iconUri": "https://webocu.github.io/apps/com.sostk.vplayer/icon.png",
       "manifest": {
         "id": "com.sostk.vplayer",
-        "version": "0.1.1",
+        "version": "0.1.2",
         "type": "native",
         "title": "Pylon (mod)",
         "appDescription": "VLC's playback engine as a native webOS app",
         "iconUri": "https://webocu.github.io/apps/com.sostk.vplayer/icon.png",
         "sourceUrl": "https://github.com/etix-git/vplayer-mod",
         "rootRequired": "optional",
-        "ipkUrl": "https://github.com/etix-git/vplayer-mod/releases/download/v0.1.1/com.sostk.vplayer_0.1.1_arm.ipk",
+        "ipkUrl": "https://github.com/etix-git/vplayer-mod/releases/download/v0.1.2/com.sostk.vplayer_0.1.2_arm.ipk",
         "ipkHash": {
-          "sha256": "62e087c3419c66ab333c9e9d19ffb1daa6504d4fce7e6b4d11161e5856fe3a37"
+          "sha256": "2c5f33012a54a9c091b47724343621733530c5d4a166d9ecfc1d74acd0554720"
         },
-        "ipkSize": 40893242
+        "ipkSize": 40889526
       },
       "shortDescription": "VLC's playback engine as a native webOS app (mod)",
       "fullDescriptionUrl": "https://webocu.github.io/apps/com.sostk.vplayer/description.html"
