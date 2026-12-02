@@ -7,13 +7,13 @@
       "shortDescription": "Overlay app launcher for webOS TV",
       "appDescription": "WebOS Custom UI app launcher: a dock at the edge of the picture, driven by the remote",
       "github": "webocu/webocu-dock",
-      "version": "0.3.2",
-      "type": "web",
+      "version": "0.4.1",
+      "type": "native",
       "rootRequired": "optional",
       "ipkHash": {
-        "sha256": "e43bd32d4bb8e96bb41fffd98f3e129be9fee609977d412ecf70a0069f80653f"
+        "sha256": "6eb1c4e1d68867fc4077339f5ec082c1bca2cdea4f7c7ee9b8dbb6017bee18f3"
       },
-      "ipkSize": 3186382
+      "ipkSize": 4164650
     },
     {
       "id": "webocu.settings",
@@ -21,13 +21,27 @@
       "shortDescription": "Overlay settings panel for webOS TV",
       "appDescription": "WebOS Custom UI Settings: screen, sound, power and system options in a panel over the picture",
       "github": "webocu/webocu-settings",
-      "version": "0.3.3",
-      "type": "web",
+      "version": "0.4.1",
+      "type": "native",
       "rootRequired": "optional",
       "ipkHash": {
-        "sha256": "e0c30dccde54c45c8c30e6d4a4347a73554b9090180e0db8487c3e39a1b3ae57"
+        "sha256": "2826a3edc136d7e64b8eee1fcffa2a48be942539370e38aea7762d8f718e35ce"
       },
-      "ipkSize": 1551230
+      "ipkSize": 2575412
+    },
+    {
+      "id": "com.sostk.vplayer",
+      "title": "Pylon (mod)",
+      "shortDescription": "VLC's playback engine as a native webOS app (mod)",
+      "appDescription": "VLC's playback engine as a native webOS app",
+      "github": "etix-git/vplayer-mod",
+      "version": "0.1.2",
+      "type": "native",
+      "rootRequired": "optional",
+      "ipkHash": {
+        "sha256": "2c5f33012a54a9c091b47724343621733530c5d4a166d9ecfc1d74acd0554720"
+      },
+      "ipkSize": 40889526
     }
   ]
 }
