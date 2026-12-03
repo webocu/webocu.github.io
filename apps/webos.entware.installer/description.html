@@ -1,0 +1,14 @@
+<p><b>Entware Installer</b> installs <a href="https://github.com/Entware/Entware">Entware</a> (https://github.com/Entware/Entware) on a rooted webOS TV: a package repository with thousands of command-line programs for the TV's shell, installed with <code>opkg install mc htop nano …</code>. You set it up with the remote; there is nothing to copy by hand and no <code>~/.profile</code> to edit.</p>
+<p><img src="https://webocu.github.io/apps/webos.entware.installer/preview.gif" alt="Entware Installer on the TV screen: the room check before the install, the switches, the Packages tab and the Log tab with the journal"></p>
+<ul>
+  <li>Checks the room first, from Entware's live package index: the base system plus 100 MB for packages is recommended. With less the app warns you but still installs.</li>
+  <li>Installs Entware into <code>/media/entware/opt</code> and mounts it on <code>/opt</code> at every boot, then starts Entware's services. An existing install there is taken over.</li>
+  <li>Connects Entware to root's ssh shell with one block in <code>~/.profile</code>. Switches: Entware's opkg as <code>opkg</code>, and a welcome screen at ssh login.</li>
+  <li>A Packages tab: what Entware is, links that open in the TV's browser (entware.net, the package list, the wiki), and what is on this TV: installed and available packages, the room Entware takes, each installed package with its version and description.</li>
+  <li>Keeps a journal on the Log tab: every step of the install, the switches and the removal, with the time.</li>
+  <li>Replaces a hand-made setup: old PATH and alias lines, an old <code>init.d/00_entware</code>, a bind of Entware's <code>opkg.conf</code> over the system's.</li>
+  <li>Removes itself cleanly: <b>Remove Entware completely</b> stops Entware's programs, unmounts <code>/opt</code> and deletes <code>/media/entware</code>. Uninstalling the app leaves Entware installed and running; remove it from the app first if you want it gone.</li>
+</ul>
+<p><b>Root is required</b>: the app runs its script as root through the Homebrew Channel. The TV needs a network connection for the install.</p>
+<p>This is an unofficial project, not made by, endorsed by or affiliated with the Entware team; it downloads Entware's own installer and packages from Entware's servers. Licence: MIT (Entware itself: GPL-2.0, each package its own).</p>
+<p>Source: <a href="https://github.com/etix-git/entware-installer">github.com/etix-git/entware-installer</a> · Entware: <a href="https://github.com/Entware/Entware">github.com/Entware/Entware</a></p>
