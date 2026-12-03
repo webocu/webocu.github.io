@@ -35,13 +35,13 @@
       "shortDescription": "VLC's playback engine as a native webOS app (mod)",
       "appDescription": "VLC's playback engine as a native webOS app",
       "github": "etix-git/vplayer-mod",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "type": "native",
       "rootRequired": "optional",
       "ipkHash": {
-        "sha256": "2c5f33012a54a9c091b47724343621733530c5d4a166d9ecfc1d74acd0554720"
+        "sha256": "53ecab8d6be14d4e37b2c7750e64dd3601537dec95c770416f5f0cdb42856daf"
       },
-      "ipkSize": 40889526
+      "ipkSize": 40889200
     }
   ]
 }
