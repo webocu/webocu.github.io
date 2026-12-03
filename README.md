@@ -1,13 +1,14 @@
 # webocu.github.io
 
 An app catalog for the [webOS Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel)
-with the WebOCU apps for webOS TV, and a modified version of the Pylon player:
+with the WebOCU apps for webOS TV, a modified version of the Pylon player, and an installer for Entware:
 
 | App | Id | Source |
 | --- | --- | --- |
 | WebOCU Dock: an overlay app launcher | `webocu.dock` | [webocu/webocu-dock](https://github.com/webocu/webocu-dock) |
 | WebOCU Settings: an overlay settings panel | `webocu.settings` | [webocu/webocu-settings](https://github.com/webocu/webocu-settings) |
 | Pylon (mod): VLC's playback engine, a modified version of [Pylon](https://github.com/Native-Webos/vplayer) with the same id | `com.sostk.vplayer` | [etix-git/vplayer-mod](https://github.com/etix-git/vplayer-mod) |
+| Entware Installer: installs [Entware](https://github.com/Entware/Entware) on a rooted TV (needs root) | `webos.entware.installer` | [etix-git/entware-installer](https://github.com/etix-git/entware-installer) |
 
 ## Add it to the Homebrew Channel
 
@@ -51,7 +52,8 @@ Needs Node 20 or newer, nothing else.
    `<id>_<version>_<arch>.ipk` attached (`arm` for a native app, `all` for a web app; `asset` in
    `apps.json` overrides the name). Never replace an asset after it is published; release a new version.
 2. Here: `make sync APP=<id> VERSION=<version>`. It downloads the asset and writes its `sha256` and size
-   into `apps.json`. Add `ICON=1` to refresh the icon from the tag.
+   into `apps.json`. Add `ICON=1` to refresh the icon from the tag (`pkg/icon.png` for a native app,
+   `source/icons/icon.png` for a web app; `iconPath` in `apps.json` overrides it).
 3. `make build`, then `make check` and `make verify`.
 4. Commit and push. GitHub Pages publishes `main`; `make verify LIVE=1` checks the published site.
 

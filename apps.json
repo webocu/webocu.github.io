@@ -42,6 +42,21 @@
         "sha256": "53ecab8d6be14d4e37b2c7750e64dd3601537dec95c770416f5f0cdb42856daf"
       },
       "ipkSize": 40889200
+    },
+    {
+      "id": "webos.entware.installer",
+      "title": "Entware Installer",
+      "shortDescription": "Installs Entware and its opkg packages on a rooted webOS TV",
+      "appDescription": "Installs Entware (https://github.com/Entware/Entware) on a rooted TV and mounts it on /opt at every boot",
+      "github": "etix-git/entware-installer",
+      "iconPath": "app/icon.png",
+      "version": "0.1.0",
+      "type": "web",
+      "rootRequired": true,
+      "ipkHash": {
+        "sha256": "587cfe931ea24923efa2b389b439babffcd9b91eb0e784c6eba45780db7f89c6"
+      },
+      "ipkSize": 58330
     }
   ]
 }

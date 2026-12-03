@@ -1,9 +1,9 @@
 {
   "paging": {
     "page": 1,
-    "count": 3,
+    "count": 4,
     "maxPage": 1,
-    "itemsTotal": 3
+    "itemsTotal": 4
   },
   "packages": [
     {
@@ -71,6 +71,28 @@
       },
       "shortDescription": "VLC's playback engine as a native webOS app (mod)",
       "fullDescriptionUrl": "https://webocu.github.io/apps/com.sostk.vplayer/description.html"
+    },
+    {
+      "id": "webos.entware.installer",
+      "title": "Entware Installer",
+      "iconUri": "https://webocu.github.io/apps/webos.entware.installer/icon.png",
+      "manifest": {
+        "id": "webos.entware.installer",
+        "version": "0.1.0",
+        "type": "web",
+        "title": "Entware Installer",
+        "appDescription": "Installs Entware (https://github.com/Entware/Entware) on a rooted TV and mounts it on /opt at every boot",
+        "iconUri": "https://webocu.github.io/apps/webos.entware.installer/icon.png",
+        "sourceUrl": "https://github.com/etix-git/entware-installer",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/etix-git/entware-installer/releases/download/v0.1.0/webos.entware.installer_0.1.0_all.ipk",
+        "ipkHash": {
+          "sha256": "587cfe931ea24923efa2b389b439babffcd9b91eb0e784c6eba45780db7f89c6"
+        },
+        "ipkSize": 58330
+      },
+      "shortDescription": "Installs Entware and its opkg packages on a rooted webOS TV",
+      "fullDescriptionUrl": "https://webocu.github.io/apps/webos.entware.installer/description.html"
     }
   ]
 }
