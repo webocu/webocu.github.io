@@ -30,6 +30,20 @@
       "ipkSize": 2575412
     },
     {
+      "id": "webocu.shades",
+      "title": "WebOCU Shades",
+      "shortDescription": "Dimming and tint overlay for webOS TV",
+      "appDescription": "WebOS Custom UI Shades: dimming and tint over the picture, set from a panel in the corner",
+      "github": "webocu/webocu-shades",
+      "version": "0.1.0",
+      "type": "native",
+      "rootRequired": "optional",
+      "ipkHash": {
+        "sha256": "d3584a63a0b6805c1418fefacd5e6630d71faa2ec2e71b10bcbf37dbbab24155"
+      },
+      "ipkSize": 1080748
+    },
+    {
       "id": "com.sostk.vplayer",
       "title": "Pylon (mod)",
       "shortDescription": "VLC's playback engine as a native webOS app (mod)",
