@@ -56,18 +56,18 @@
       "iconUri": "https://webocu.github.io/apps/webocu.shades/icon.png",
       "manifest": {
         "id": "webocu.shades",
-        "version": "0.2.0",
+        "version": "0.2.1",
         "type": "native",
         "title": "WebOCU Shades",
         "appDescription": "WebOS Custom UI Shades: dimming and tint over the picture, set from a panel in the corner",
         "iconUri": "https://webocu.github.io/apps/webocu.shades/icon.png",
         "sourceUrl": "https://github.com/webocu/webocu-shades",
         "rootRequired": "optional",
-        "ipkUrl": "https://github.com/webocu/webocu-shades/releases/download/v0.2.0/webocu.shades_0.2.0_arm.ipk",
+        "ipkUrl": "https://github.com/webocu/webocu-shades/releases/download/v0.2.1/webocu.shades_0.2.1_arm.ipk",
         "ipkHash": {
-          "sha256": "90792eab84f638ae1409d56c102f79fd324c4c876d8a34549a025faa0f2bea1a"
+          "sha256": "5e041d289f822e4938d978fcf31c9f73bdbd80754c789876dbe9b8973a538541"
         },
-        "ipkSize": 1121462
+        "ipkSize": 1124772
       },
       "shortDescription": "Dimming and tint overlay for webOS TV",
       "fullDescriptionUrl": "https://webocu.github.io/apps/webocu.shades/description.html"
