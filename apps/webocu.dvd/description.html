@@ -1,0 +1,10 @@
+<p><b>WebOCU DVD</b> reads discs from a USB CD/DVD drive on a webOS TV. The TV sees the drive but cannot read discs; the app mounts them through the TV's own FUSE, read only, at <code>/tmp/usb/sr0/sr0</code>, where players and file managers find them. A small panel shows the disc and switches auto-mount. A native app (Rust and SDL2).</p>
+<p><img src="https://webocu.github.io/apps/webocu.dvd/preview.gif" alt="WebOCU DVD on the TV screen: the panel with a DVD-Video disc mounted"></p>
+<ul>
+  <li>Data CDs and DVDs in UDF or ISO 9660, DVD-Video, audio CDs (one WAV file a track).</li>
+  <li>Auto-mount: a disc is mounted when it goes in and unmounted when it comes out.</li>
+  <li>Start with TV, a TV notification when a disc is mounted, ⏏ to eject.</li>
+  <li>Eight languages; by default the language of the TV.</li>
+</ul>
+<p><b>Root is required</b>: the disc is mounted by a script that runs as root through the Homebrew Channel.</p>
+<p>Source: <a href="https://github.com/webocu/webocu-dvd">github.com/webocu/webocu-dvd</a> · Issues: <a href="https://github.com/webocu/webocu-dvd/issues">github.com/webocu/webocu-dvd/issues</a></p>

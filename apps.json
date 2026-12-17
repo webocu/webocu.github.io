@@ -44,6 +44,20 @@
       "ipkSize": 1125942
     },
     {
+      "id": "webocu.dvd",
+      "title": "WebOCU DVD",
+      "shortDescription": "USB CD/DVD drive app for webOS TV",
+      "appDescription": "WebOS Custom UI DVD: discs from a USB CD/DVD drive, mounted through the TV's FUSE",
+      "github": "webocu/webocu-dvd",
+      "version": "0.1.0",
+      "type": "native",
+      "rootRequired": true,
+      "ipkHash": {
+        "sha256": "8096192d87e8e664b6dc72a59fb0a3c22e1a474e24623413e8448c662e7b504d"
+      },
+      "ipkSize": 1237940
+    },
+    {
       "id": "com.sostk.vplayer",
       "title": "Pylon (mod)",
       "shortDescription": "VLC's playback engine as a native webOS app (mod)",
