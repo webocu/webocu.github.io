@@ -49,13 +49,13 @@
       "shortDescription": "USB CD/DVD drive app for webOS TV",
       "appDescription": "WebOS Custom UI DVD: discs from a USB CD/DVD drive, mounted through the TV's FUSE",
       "github": "webocu/webocu-dvd",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "type": "native",
       "rootRequired": true,
       "ipkHash": {
-        "sha256": "8096192d87e8e664b6dc72a59fb0a3c22e1a474e24623413e8448c662e7b504d"
+        "sha256": "0d6edf99b9915624c4ca620a05c22ebc1fd388c0aba67590a7a67a71e2916159"
       },
-      "ipkSize": 1237940
+      "ipkSize": 1874906
     },
     {
       "id": "com.sostk.vplayer",
