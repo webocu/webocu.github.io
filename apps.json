@@ -63,13 +63,13 @@
       "shortDescription": "VLC's playback engine as a native webOS app (mod)",
       "appDescription": "VLC's playback engine as a native webOS app",
       "github": "etix-git/vplayer-mod",
-      "version": "0.1.4",
+      "version": "1.5.0",
       "type": "native",
       "rootRequired": "optional",
       "ipkHash": {
-        "sha256": "dd3257129e8d590014cf223f42126b67341449b2398fbc2c8808aee6c00ad965"
+        "sha256": "700d46f5d48acad19615ec2f8c36bf37ca763d76d53f6193003aa0a038469781"
       },
-      "ipkSize": 41040772
+      "ipkSize": 41544324
     },
     {
       "id": "webos.entware.installer",
