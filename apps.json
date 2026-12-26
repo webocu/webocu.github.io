@@ -67,9 +67,9 @@
       "type": "native",
       "rootRequired": "optional",
       "ipkHash": {
-        "sha256": "99df3527f802fb55e993176fe28d3c8dd25722b014694cf532b87a72a08c0067"
+        "sha256": "2d8913c91f8bf2116e593a54b0e6db8710b479d2f8a5c11a55cb4c19dc305402"
       },
-      "ipkSize": 46624478
+      "ipkSize": 46623644
     },
     {
       "id": "webos.entware.installer",
