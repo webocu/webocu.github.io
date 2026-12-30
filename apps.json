@@ -67,9 +67,9 @@
       "type": "native",
       "rootRequired": true,
       "ipkHash": {
-        "sha256": "c9feedbc5beebb0b77a02e2eecb8421449042094643573bcefd4f3d17d76feb4"
+        "sha256": "83b967d451ea452c123f79f4fd79d1b59f0440438e4dfddea29d740c30119dc9"
       },
-      "ipkSize": 1055464
+      "ipkSize": 1054704
     },
     {
       "id": "com.sostk.vplayer",
