@@ -58,6 +58,20 @@
       "ipkSize": 1874906
     },
     {
+      "id": "webocu.clipboard",
+      "title": "WebOCU Clipboard",
+      "shortDescription": "Copy and Paste for the on-screen keyboard of webOS TV",
+      "appDescription": "WebOS Custom UI Clipboard: Copy and Paste in the TV's on-screen keyboard, between any two apps",
+      "github": "webocu/webocu-clipboard",
+      "version": "0.1.0",
+      "type": "native",
+      "rootRequired": true,
+      "ipkHash": {
+        "sha256": "c9feedbc5beebb0b77a02e2eecb8421449042094643573bcefd4f3d17d76feb4"
+      },
+      "ipkSize": 1055464
+    },
+    {
       "id": "com.sostk.vplayer",
       "title": "Pylon (mod)",
       "shortDescription": "VLC's playback engine as a native webOS app (mod)",
