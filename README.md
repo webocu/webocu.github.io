@@ -9,6 +9,7 @@ with the WebOCU apps for webOS TV, a modified version of the Pylon player, and a
 | WebOCU Settings: an overlay settings panel | `webocu.settings` | [webocu/webocu-settings](https://github.com/webocu/webocu-settings) |
 | WebOCU Shades: a dimming and tint overlay | `webocu.shades` | [webocu/webocu-shades](https://github.com/webocu/webocu-shades) |
 | WebOCU DVD: a USB CD/DVD drive, mounted through the TV's FUSE (needs root) | `webocu.dvd` | [webocu/webocu-dvd](https://github.com/webocu/webocu-dvd) |
+| WebOCU Clipboard: Copy and Paste in the on-screen keyboard (needs root) | `webocu.clipboard` | [webocu/webocu-clipboard](https://github.com/webocu/webocu-clipboard) |
 | Pylon (mod): VLC's playback engine, a modified version of [Pylon](https://github.com/Native-Webos/vplayer) with the same id | `com.sostk.vplayer` | [etix-git/vplayer-mod](https://github.com/etix-git/vplayer-mod) |
 | Entware Installer: installs [Entware](https://github.com/Entware/Entware) on a rooted TV (needs root) | `webos.entware.installer` | [etix-git/entware-installer](https://github.com/etix-git/entware-installer) |
 
