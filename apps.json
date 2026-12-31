@@ -63,13 +63,13 @@
       "shortDescription": "Copy, Paste and text from a phone in the on-screen keyboard of webOS TV",
       "appDescription": "WebOS Custom UI Clipboard: Copy and Paste in the TV's on-screen keyboard, between any two apps, and text from a phone",
       "github": "webocu/webocu-clipboard",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "type": "native",
       "rootRequired": true,
       "ipkHash": {
-        "sha256": "c8edc12f23fc2476c4c64168fb1694062f7d9dd5809264ee31ff4cbffe7d5c1b"
+        "sha256": "63f401ba3fe4232333d4947909cf3afa537a993aaa90a1050240f89aa99fb57b"
       },
-      "ipkSize": 1162492
+      "ipkSize": 1156656
     },
     {
       "id": "com.sostk.vplayer",
