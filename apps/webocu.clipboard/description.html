@@ -1,11 +1,12 @@
-<p><b>WebOCU Clipboard</b> adds Copy and Paste to the on-screen keyboard of a webOS TV: copy the text of a field in one app and paste it into a field of another, or send a text from a phone. A small panel in the top-left corner switches the buttons and shows what is in the clipboard. A native app (Rust and SDL2).</p>
-<p><img src="https://webocu.github.io/apps/webocu.clipboard/preview.gif" alt="WebOCU Clipboard on the TV screen: Copy and Paste in the keyboard, then the panel with text in the clipboard"></p>
+<p><b>WebOCU Clipboard</b> adds Copy, QR and Paste to the on-screen keyboard of a webOS TV: copy the text of a field in one app and paste it into a field of another, or send a text from a phone. A small panel in the top-left corner switches the buttons and shows what is in the clipboard. A native app (Rust and SDL2).</p>
+<p><img src="https://webocu.github.io/apps/webocu.clipboard/preview.gif" alt="WebOCU Clipboard on the TV screen: Copy, QR and Paste in the keyboard, the QR code above it, then the panel with text in the clipboard"></p>
 <ul>
   <li>Copy takes the text of the field, up to 4 KB: the whole text in web apps, what was typed in SDL apps.</li>
   <li>Paste types the clipboard into any field.</li>
   <li>QR shows the TV's address: the phone's page sends texts into the clipboard and types them into the field. The phone types the TV's pairing code once.</li>
+  <li>QR in the corner (off by default): a circle at the top-left corner opens the QR code over any app, on any keyboard; there the phone's text is typed through the TV's input method.</li>
   <li>Start with TV, Clear, the clipboard's text in the panel.</li>
-  <li>The panel in eight languages, by default the language of the TV; the buttons in the language the keyboard is set to.</li>
+  <li>The panel in eight languages, by default the language of the TV; the voice guide says the buttons' names in the language the keyboard is set to.</li>
 </ul>
 <p><b>Root is required</b>: the keyboard is changed by a script that runs as root through the Homebrew Channel. Only keyboards it was tried on are changed: webOS TV Lite 7.4, firmware 04.42.26 (webOS Hub).</p>
 <p>Source: <a href="https://github.com/webocu/webocu-clipboard">github.com/webocu/webocu-clipboard</a> · Issues: <a href="https://github.com/webocu/webocu-clipboard/issues">github.com/webocu/webocu-clipboard/issues</a></p>

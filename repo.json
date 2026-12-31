@@ -109,9 +109,9 @@
         "rootRequired": true,
         "ipkUrl": "https://github.com/webocu/webocu-clipboard/releases/download/v0.2.2/webocu.clipboard_0.2.2_arm.ipk",
         "ipkHash": {
-          "sha256": "5ecd0ec466db38f60316d6295b1f3425178d5ef3c4c81c603c3eec3e63808cf3"
+          "sha256": "80a1b9c8dc63992ee3baa53cd3c8194b3370b3e552dbe8edf83801779de1f013"
         },
-        "ipkSize": 1184952
+        "ipkSize": 1186356
       },
       "shortDescription": "Copy, Paste and text from a phone in the on-screen keyboard of webOS TV",
       "fullDescriptionUrl": "https://webocu.github.io/apps/webocu.clipboard/description.html"
